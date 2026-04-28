@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NextGen Kitchen | Smart Home Tech</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <h1>NextGen Kitchen</h1>
+            <p>Upgrading your culinary experience with the latest smart home gadgets.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="post-grid">
+            <article class="card">
+                <img src="https://images.unsplash.com/photo-1588854337236-6889d631faa8?q=80&w=800&auto=format&fit=crop" alt="Smart Kitchen Gadgets" class="card-img">
+                <div class="card-content">
+                    <h2><a href="top-5-smart-kitchen-gadgets.html">Top 5 Smart Kitchen Gadgets You Actually Need in 2026</a></h2>
+                    <p>From Wi-Fi air fryers to app-controlled coffee makers, here are the best tech upgrades that will completely automate your kitchen.</p>
+                    <a href="top-5-smart-kitchen-gadgets.html" class="read-more">Read the Guide &rarr;</a>
+                </div>
+            </article>
+            </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 NextGen Kitchen. All rights reserved.</p>
+            <p class="disclaimer">Disclaimer: As an Amazon Associate, we earn from qualifying purchases made through our links.</p>
+        </div>
+    </footer>
+</body>
+</html>
